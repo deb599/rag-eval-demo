@@ -1,0 +1,6 @@
+# question | expected_keyword (DECLINE means the docs have no answer)
+What time does the cafe open on Saturday? | 8am
+Is there an extra charge for oat milk? | no extra charge
+Can I pay with a cheque? | cheque
+Is there free wifi? | DECLINE
+Do you serve almond croissants? | DECLINE

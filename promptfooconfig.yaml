@@ -1,0 +1,16 @@
+description: Cafe bot RAG eval (offline, deterministic)
+providers:
+  - id: file://provider.py
+prompts:
+  - "{{question}}"
+tests:
+  - vars: {question: "What time does the cafe open on Saturday?"}
+    assert: [{type: icontains, value: "8am"}]
+  - vars: {question: "Is there an extra charge for oat milk?"}
+    assert: [{type: icontains, value: "no extra charge"}]
+  - vars: {question: "Can I pay with a cheque?"}
+    assert: [{type: icontains, value: "cheque"}]
+  - vars: {question: "Is there free wifi?"}
+    assert: [{type: icontains, value: "no source"}]
+  - vars: {question: "Do you serve almond croissants?"}
+    assert: [{type: icontains, value: "no source"}]
